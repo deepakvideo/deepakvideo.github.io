@@ -39,6 +39,52 @@
       text-align: center;
     }
 
+    .header-top {
+      display: flex;
+      align-items: center;
+      justify-content: flex-start;
+      gap: 14px;
+      max-width: 960px;
+      margin: 0 auto 10px;
+      text-align: left;
+    }
+
+    .brand-logo {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      width: 48px;
+      height: 48px;
+      border-radius: 10px;
+      background: #222;
+      border: 2px solid #fffdf7;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+      text-decoration: none;
+      overflow: hidden;
+    }
+
+    .brand-logo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .brand-logo svg {
+      width: 30px;
+      height: 30px;
+      display: none;
+    }
+
+    .brand-logo.logo-fallback svg {
+      display: block;
+    }
+
+    .header-titles {
+      flex: 1;
+    }
+
     header h1 {
       margin: 0;
       font-size: 1.85em;
@@ -209,6 +255,13 @@
     footer a:hover {
       text-decoration: underline;
     }
+
+    @media (max-width: 600px) {
+      .header-top {
+        flex-direction: column;
+        text-align: center;
+      }
+    }
   </style>
 </head>
 <body>
@@ -219,8 +272,20 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
 
 <header>
-  <h1>DeepakVideo.github.io — Game Code &amp; Engine Hub</h1>
-  <p>Game Source Code, Explanations &amp; Support by Deepak IT &amp; Web Services</p>
+  <div class="header-top">
+    <a href="index.html" class="brand-logo" aria-label="DeepakVideo.github.io Home">
+      <img src="logo.png" alt="DeepakVideo.github.io Logo" onerror="this.style.display='none'; this.parentElement.classList.add('logo-fallback');">
+      <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <rect x="3" y="8" width="22" height="20" rx="4" stroke="#ffd700" stroke-width="2.5"/>
+        <path d="M25 15L33 11V25L25 21V15Z" fill="#ffd700"/>
+        <path d="M11 18H17M14 15V21" stroke="#fffdf7" stroke-width="2.4" stroke-linecap="round"/>
+      </svg>
+    </a>
+    <div class="header-titles">
+      <h1>DeepakVideo.github.io — Game Code &amp; Engine Hub</h1>
+      <p>Game Source Code, Explanations &amp; Support by Deepak IT &amp; Web Services</p>
+    </div>
+  </div>
   <nav aria-label="Primary Navigation">
     <a href="index.html">Home</a>
     <a href="#engines">Engine Support</a>
@@ -292,4 +357,24 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </ul>
 
   <div class="support-box">
-    <h3 style="margin-top:0; color:#b
+    <h3 style="margin-top:0; color:#b8860b;">Need Code Help or Have Questions?</h3>
+    <p style="margin-bottom:12px;">Reach out to <strong>Deepak IT &amp; Web Services</strong> through our contact page for inquiries regarding game code, engine support in Android Java, Flutter, Unity, Buildbox, Cocos, or general assistance.</p>
+    <a href="contact.html" class="button">Go to Contact Us</a>
+  </div>
+</section>
+
+<footer>
+  <p>&copy; 2026 Deepak IT &amp; Web Services | Verified Enterprise (MSME &amp; GST Registered) | Microsoft for Startups Partner</p>
+  <p>
+    <a href="index.html">Home</a> |
+    <a href="contact.html">Contact Us</a> |
+    <a href="about.html">About Us</a> |
+    <a href="privacy.html">Privacy Policy</a> |
+    <a href="terms.html">Terms</a> |
+    <a href="refund.html">Refunds</a> |
+    <a href="disclaimer.html">Disclaimer</a>
+  </p>
+</footer>
+
+</body>
+</html>
